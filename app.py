@@ -204,10 +204,13 @@ with tab2:
     c1.pyplot(fig)
     gap_by_owner = data.groupby("ownership")["gap"].mean()
     c2.write(f"Each box shows the gap in one subject for public (blue) and private (orange) schools. "
-             f"The gap is much bigger in the maths subjects than in English. "
-             f"Inside the same subject, public and private schools look almost the same "
-             f"(mean gap: public {gap_by_owner['Public']:+.2f}, private {gap_by_owner['Private']:+.2f}). "
-             f"So we expect *subject* to be a strong predictor and *ownership* a weak one.")
+             f"The gap is bigger in most maths subjects (median 0.6-0.9) than in English (0.2-0.4); "
+             f"Maths 1P-Y is an exception (median 0.4). Inside a subject, private schools are not always "
+             f"the same as public ones: their mean gap is higher in Norwegian main vg3 (PB) (+0.28) and "
+             f"lower in Maths 1T (-0.25). These differences go in both directions, so the overall means are "
+             f"almost equal (public {gap_by_owner['Public']:+.2f}, private {gap_by_owner['Private']:+.2f}). "
+             f"Some private groups are small (e.g. 19 rows in Maths 1P-Y). "
+             f"So we expect *subject* to be a strong predictor and *ownership* alone a weak one.")
 
     st.subheader("3. Box plot of a numeric predictor by class")
     c1, c2 = st.columns([3, 2])

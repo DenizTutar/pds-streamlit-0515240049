@@ -50,8 +50,8 @@ Model · Make a prediction.
 ## Run the app locally
 
 ```bash
-git clone https://github.com/<username>/pds-streamlit-<studentnumber>.git
-cd pds-streamlit-<studentnumber>
+git clone https://github.com/DenizTutar/pds-streamlit-0515240049.git
+cd pds-streamlit-0515240049
 pip install -r requirements.txt
 streamlit run app.py
 ```
@@ -97,7 +97,7 @@ I used **Claude (Anthropic)** in this project for the following parts:
 - **How I checked the output:** I can explain every function,
   ran the app locally with `streamlit run app.py`, compared the cleaned row counts with the raw
   file, checked that the one-hot encoder is fitted only on the training set, checked the
-  accuracy on the test set, and changed.
+  accuracy on the test set.
 
 All results in the app are the real results of the model; the data and the test set were not
 manipulated.
