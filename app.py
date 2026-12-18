@@ -338,10 +338,8 @@ Both techniques agree: **subject** is the most important variable and **ownershi
 Ownership has a very small chi-squared score and p = {chi.loc['ownership', 'p_value']:.2f} > 0.05, so there is
 **no significant relation** between ownership and lenient grading. This matches the box plot in Tab 2:
 the gap depends on the subject (much bigger in maths), not on who owns the school.
-The Random Forest ranks the numeric size variables in the middle, but their correlation with the gap is weak (Tab 3).
-
-**Answer to our question:** in 2022-2026, private schools do **not** grade more leniently than public schools.
-""")
+The Random Forest ranks the numeric size variables in the middle, but their correlation with the gap is weak (Tab 3).""")
+    st.subheader("Answer to our question:** in 2022-2026, private schools do **not** grade more leniently than public schools.")
 
     st.subheader("c) Feature selection (top-k features)")
     k = st.slider("Number of top features", 1, len(FEATURES), 3)
