@@ -4,8 +4,8 @@
 
 - **Name:** Deniz Tutar
 - **Student number:** 0515240049
-- **App link:** TODO – https://....streamlit.app
-- **Repository:** TODO – https://github.com/<username>/pds-streamlit-<studentnumber>
+- **App link:** https://pds-app-0515240049.streamlit.app/
+- **Repository:** https://github.com/DenizTutar/pds-streamlit-0515240049
 
 ## Project
 
@@ -86,7 +86,6 @@ README.md                                This file
 
 ## AI Use Statement
 
-I used Claude to brainstorm outline ideas / check clarity and flow. All arguments, sources, and final edits are my own, and I verified any suggested details independently.
 
 I used **Claude (Anthropic)** in this project for the following parts:
 

@@ -12,6 +12,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, confusion_matrix
 
 st.set_page_config(page_title="Do private schools inflate grades?", layout="wide")
+st.markdown("Deniz Tutar - 0515240049")
 
 DATA_PATH = "data/udir_karakterer_vgs_2022_2026.csv"
 SOURCE_URL = "https://www.udir.no/tall-og-forskning/statistikk/statistikk-videregaende-skole/karakterer-vgs/"
